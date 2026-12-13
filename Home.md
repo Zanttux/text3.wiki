@@ -14,10 +14,13 @@ every change; see [[Install]].
 - [[Keyboard shortcuts]]: every default shortcut and the Notepad++
   preset.
 - [[Settings]]: what each setting does and where settings are stored.
+- [[Print]]: print and export as PDF, Markdown preview on paper.
 
 ## Guides
 
 - [[Make your own theme]]: write a colour theme file.
+- [[Make your own language]]: highlight a language Text³ does not
+  know yet.
 - [[Languages]]: interface languages and syntax highlighting.
 - [[Markdown]]: source, preview, diagrams and formatting commands.
 - [[Large files and logs]]: the log viewer and very large files.

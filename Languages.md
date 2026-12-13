@@ -30,6 +30,16 @@ To start Text³ once in another language, set the environment variable
 `TEXT3_LOCALE`, for example `TEXT3_LOCALE=de-DE text3` in a Linux or
 macOS terminal. It takes precedence over the setting.
 
+On macOS you can also use the system's own way of testing a language,
+which Xcode uses too:
+`open -n /Applications/Text³.app --args -AppleLanguages "(fi)"`. It
+takes precedence over `TEXT3_LOCALE` and the setting for that run and
+changes neither. Other Cocoa options of this form (`-AppleLocale fi_FI`,
+`-NSDocumentRevisionsDebugMode YES`) are left to macOS. The language
+applies when Text³ starts its window: `--help` and messages about an
+unknown option use the usual order (`TEXT3_LOCALE`, the setting, the
+system).
+
 ## Syntax highlighting
 
 Text³ highlights these 39 languages:
@@ -43,7 +53,9 @@ Text³ chooses the language from the file name (for example `.py`,
 `Makefile` or `Dockerfile`), or, when the name says nothing, from the
 first line: a `#!` line such as `#!/usr/bin/env python3`, an XML
 declaration or an HTML doctype. Files it does not recognise are plain
-text.
+text. For a language Text³ does not know, you can write your own
+language file: see [[Make your own language]]. Your languages are
+chosen before the built-in ones.
 
 To choose another language for a tab, click the language in the status
 bar. **Detect automatically** goes back to Text³'s own choice.
@@ -54,12 +66,12 @@ named after the opening ` ``` `).
 
 ### What each language supports
 
-- **Toggle Line Comment** (**Edit › Toggle Line Comment**) uses the
+- **Toggle Line Comment** (**Edit › Lines › Toggle Line Comment**) uses the
   language's line comment, such as `//`, `#`, `--`, `;` or `REM`. CSS,
   Diff, HTML, JSON, Markdown and XML have no line comments.
 - **Folding** (**View › Folding**) follows the language's syntax tree
   where there is one, and the indentation otherwise.
-- Symbols for **Edit › Go to Anything…** (`@name`) come from the syntax
+- Symbols for **Edit › Go To › Go to Anything…** (`@name`) come from the syntax
   tree. Dart, Dockerfile, Elixir, Haskell, Kotlin, Objective-C, Perl,
   Scala, SQL and Swift use a lighter highlighter that has no syntax
   tree, so they have no symbols and no languages inside them.

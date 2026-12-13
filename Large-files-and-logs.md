@@ -18,7 +18,7 @@ In the log viewer:
   text. The `.*` button makes the filter a regular expression.
 - **View › Follow Log** keeps showing the end of the file as other
   programs add lines to it, like `tail -f`.
-- **Edit › Go to Line…** (Ctrl+L, Cmd+L on macOS) jumps to a line.
+- **Edit › Go To › Go to Line…** (Ctrl+L, Cmd+L on macOS) jumps to a line.
 - The file is read in the background. Until it is done, Text³ shows
   how far it has got ("Reading… 40%"), and you can already scroll.
 - Very long lines are cut after 16 KB in the view.
@@ -35,6 +35,7 @@ Some features have their own size limits:
 
 | Feature | Limit |
 |---|---|
+| Markdown preview beside the text when a file opens | Documents up to about 256 KB of text |
 | Markdown preview | Documents up to 2 MB |
 | Local history | Files up to 10 MB are kept |
 | CSV grid | The first 200,000 rows are shown |
